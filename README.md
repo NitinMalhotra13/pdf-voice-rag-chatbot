@@ -6,7 +6,7 @@ Built with **LangChain**, **HuggingFace**, **Chroma / Pinecone**, and **Python S
 
 ---
 
-## How It Works (In Plain English)
+## How It Works
 
 Instead of sending a whole PDF to an AI model at once, the chatbot finds only the most relevant paragraphs and answers strictly from them:
 
